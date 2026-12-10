@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  30 OCT 2026 16:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  10 DEC 2026 14:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -398,11 +398,16 @@ US Re-tail (with Hi-roki Saruya).
  []
 
 
-Overfull \hbox (0.86559pt too wide) in paragraph at lines 113--118
+Overfull \hbox (0.86559pt too wide) in paragraph at lines 109--114
 \T1/cmr/m/n/10.95 Dinielli, Carl-Christian Groh, Paul Hei-d-hues, Max-i-m-il-ia
 n Schae-fer, Monika Schnitzer,
  []
 
+Package marginnote Info: Margin note 1.8 is on absolute page 2 on input line 12
+0.
+Package marginnote Info: right page because not two side mode on input line 120
+.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 120.
 
 
 [1
@@ -410,41 +415,47 @@ n Schae-fer, Monika Schnitzer,
 {/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/loc
 al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 Package marginnote Info: Margin note 2.1 is on absolute page 2 on input line 12
-4.
-Package marginnote Info: right page because not two side mode on input line 124
+7.
+Package marginnote Info: right page because not two side mode on input line 127
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 124.
-Package marginnote Info: Margin note 2.2 is on absolute page 2 on input line 13
-1.
-Package marginnote Info: right page because not two side mode on input line 131
-.
-Package marginnote Info: xpos seems to be 99.58464pt on input line 131.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 127.
 
-Overfull \hbox (1.83206pt too wide) in paragraph at lines 131--138
+Overfull \hbox (1.83206pt too wide) in paragraph at lines 127--134
 \T1/cmr/m/n/10.95 (Sauder School of Busi-ness); On-line Sem-i-nar on the Eco-no
 mics of Plat-forms (Toulouse
  []
 
-Package marginnote Info: Margin note 2.3 is on absolute page 2 on input line 13
-9.
-Package marginnote Info: right page because not two side mode on input line 139
+Package marginnote Info: Margin note 2.2 is on absolute page 2 on input line 13
+5.
+Package marginnote Info: right page because not two side mode on input line 135
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 139.
-Package marginnote Info: Margin note 2.4 is on absolute page 2 on input line 14
-8.
-Package marginnote Info: right page because not two side mode on input line 148
+Package marginnote Info: xpos seems to be 99.58464pt on input line 135.
+Package marginnote Info: Margin note 2.3 is on absolute page 2 on input line 14
+4.
+Package marginnote Info: right page because not two side mode on input line 144
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 148.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 144.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 156.
+(Font)              <10.95> on input line 152.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 156.
+(Font)              <8> on input line 152.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 156.
+(Font)              <6> on input line 152.
 
-Overfull \hbox (1.70584pt too wide) in paragraph at lines 148--159
+Overfull \hbox (1.70584pt too wide) in paragraph at lines 144--155
 \T1/cmr/m/n/10.95 ness School --- De-ci-sion, Risk, and Op-er-a-tions; North-we
 st-ern Uni-ver-sity; UNC Chapel
+ []
+
+Package marginnote Info: Margin note 2.4 is on absolute page 2 on input line 15
+7.
+Package marginnote Info: right page because not two side mode on input line 157
+.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 157.
+
+Overfull \hbox (15.09795pt too wide) in paragraph at lines 157--159
+[]\T1/cmr/m/n/10.95 5th Doc-toral Work-shop on the Eco-nomics of Dig-i-ti-za-ti
+on, Ifo In-sti-tute; Young Economist
  []
 
 Package marginnote Info: Margin note 2.5 is on absolute page 2 on input line 16
@@ -452,67 +463,54 @@ Package marginnote Info: Margin note 2.5 is on absolute page 2 on input line 16
 Package marginnote Info: right page because not two side mode on input line 161
 .
 Package marginnote Info: xpos seems to be 99.58464pt on input line 161.
-
-Overfull \hbox (15.09795pt too wide) in paragraph at lines 161--163
-[]\T1/cmr/m/n/10.95 5th Doc-toral Work-shop on the Eco-nomics of Dig-i-ti-za-ti
-on, Ifo In-sti-tute; Young Economist
- []
-
-Package marginnote Info: Margin note 2.6 is on absolute page 2 on input line 16
-5.
-Package marginnote Info: right page because not two side mode on input line 165
+Package marginnote Info: Margin note 2.6 is on absolute page 3 on input line 18
+1.
+Package marginnote Info: right page because not two side mode on input line 181
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 165.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 181.
 
 
 [2{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 }]
 Package marginnote Info: Margin note 3.1 is on absolute page 3 on input line 18
-5.
-Package marginnote Info: right page because not two side mode on input line 185
-.
-Package marginnote Info: xpos seems to be 99.58464pt on input line 185.
-Package marginnote Info: Margin note 3.2 is on absolute page 3 on input line 18
-7.
-Package marginnote Info: right page because not two side mode on input line 187
-.
-Package marginnote Info: xpos seems to be 99.58464pt on input line 187.
-Package marginnote Info: Margin note 3.3 is on absolute page 3 on input line 19
 3.
-Package marginnote Info: right page because not two side mode on input line 193
+Package marginnote Info: right page because not two side mode on input line 183
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 193.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 183.
+Package marginnote Info: Margin note 3.2 is on absolute page 3 on input line 18
+9.
+Package marginnote Info: right page because not two side mode on input line 189
+.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 189.
+Package marginnote Info: Margin note 3.3 is on absolute page 3 on input line 19
+1.
+Package marginnote Info: right page because not two side mode on input line 191
+.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 191.
 Package marginnote Info: Margin note 3.4 is on absolute page 3 on input line 19
-5.
-Package marginnote Info: right page because not two side mode on input line 195
+4.
+Package marginnote Info: right page because not two side mode on input line 194
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 195.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 194.
+
+Overfull \hbox (14.00723pt too wide) in paragraph at lines 194--197
+[]\T1/cmr/m/n/10.95 Insight De-vel-op-ment Grant, So-cial Sci-ences and Hu-man-
+i-ties Re-search Coun-cil (SSHRC),
+ []
+
 Package marginnote Info: Margin note 3.5 is on absolute page 3 on input line 19
 8.
 Package marginnote Info: right page because not two side mode on input line 198
 .
 Package marginnote Info: xpos seems to be 99.58464pt on input line 198.
-
-Overfull \hbox (14.00723pt too wide) in paragraph at lines 198--201
-[]\T1/cmr/m/n/10.95 Insight De-vel-op-ment Grant, So-cial Sci-ences and Hu-man-
-i-ties Re-search Coun-cil (SSHRC),
- []
-
 Package marginnote Info: Margin note 3.6 is on absolute page 3 on input line 20
-2.
-Package marginnote Info: right page because not two side mode on input line 202
+0.
+Package marginnote Info: right page because not two side mode on input line 200
 .
-Package marginnote Info: xpos seems to be 99.58464pt on input line 202.
-Package marginnote Info: Margin note 3.7 is on absolute page 3 on input line 20
-4.
-Package marginnote Info: right page because not two side mode on input line 204
-.
-Package marginnote Info: xpos seems to be 99.58464pt on input line 204.
+Package marginnote Info: xpos seems to be 99.58464pt on input line 200.
 
 
-[3]
-
-[4] (./Sullivan_Michael_CV.aux)
+[3] (./Sullivan_Michael_CV.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -526,13 +524,13 @@ Package rerunfilecheck Info: File `Sullivan_Michael_CV.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 9944 strings out of 473190
- 153448 string characters out of 5715801
- 576241 words of memory out of 5000000
+ 9942 strings out of 473190
+ 153431 string characters out of 5715801
+ 577241 words of memory out of 5000000
  33067 multiletter control sequences out of 15000+600000
  570881 words of font info for 58 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 80i,6n,82p,332b,505s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 80i,6n,82p,332b,437s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><
 /usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></u
 sr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></usr
@@ -541,10 +539,10 @@ ocal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb></usr/loc
 al/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local
 /texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/t
 exlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on Sullivan_Michael_CV.pdf (4 pages, 151267 bytes).
+Output written on Sullivan_Michael_CV.pdf (3 pages, 157055 bytes).
 PDF statistics:
- 87 PDF objects out of 1000 (max. 8388607)
- 63 compressed objects within 1 object stream
- 17 named destinations out of 1000 (max. 500000)
+ 82 PDF objects out of 1000 (max. 8388607)
+ 59 compressed objects within 1 object stream
+ 15 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
